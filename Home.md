@@ -2,9 +2,15 @@ Willkommen zur RailPilot-Wiki!
 Welcome to the RailPilot-wiki!
 
 
-DE: Hier erfährst du, wie du den Updater anwendest um die Module auf dem Laufenden zu halten und auch wie du deine Module richtig verwendest!
+**DE:**
 
-EN: Here you will learn how to use the updater to keep the modules up to date and also how to use your modules correctly!
+Hier erfährst du, wie du den Updater anwendest um die Module auf dem Laufenden zu halten und auch wie du deine Module richtig verwendest!
+
+
+
+**EN:**
+
+Here you will learn how to use the updater to keep the modules up to date and also how to use your modules correctly!
 
 
 
